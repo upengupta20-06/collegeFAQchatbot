@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SAKEC · Admissions FAQ Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="blueprint-grid" aria-hidden="true"></div>
+
+<div class="app">
+
+  <!-- ============ SIDE PANEL ============ -->
+  <aside class="side">
+    <div class="side-top">
+      <div class="crest">SAKEC</div>
+      <h1>Admissions<br/>FAQ Desk</h1>
+      <p class="tagline">Shah &amp; Anchor Kutchhi Engineering College · Chembur, Mumbai</p>
+    </div>
+
+    <div class="stat-strip">
+      <div class="stat"><span class="stat-num">3148</span><span class="stat-label">Institute Code</span></div>
+      <div class="stat"><span class="stat-num">1985</span><span class="stat-label">Established</span></div>
+      <div class="stat"><span class="stat-num">A</span><span class="stat-label">NAAC Grade</span></div>
+    </div>
+
+    <div class="badges">
+      <span class="badge">AICTE Approved</span>
+      <span class="badge">Univ. of Mumbai</span>
+      <span class="badge">NBA Accredited</span>
+      <span class="badge">Autonomous</span>
+      <span class="badge">ISO 9001:2015</span>
+    </div>
+
+    <div class="side-section">
+      <h2>Browse by topic</h2>
+      <div id="category-list" class="category-list">
+        <!-- populated by script.js -->
+      </div>
+    </div>
+
+    <div class="side-section side-links">
+      <h2>Official links</h2>
+      <a href="https://www.sakec.ac.in/admission/" target="_blank" rel="noopener">Admission Portal ↗</a>
+      <a href="https://forms.gle/4JwUArRh4y6sXuqJ8" target="_blank" rel="noopener">Admission Inquiry Form ↗</a>
+      <a href="https://www.sakec.ac.in/" target="_blank" rel="noopener">sakec.ac.in ↗</a>
+    </div>
+
+    <div class="side-footer">
+      <span>022-25580854</span>
+      <span>info@sakec.ac.in</span>
+    </div>
+  </aside>
+
+  <!-- ============ CHAT PANEL ============ -->
+  <main class="chat">
+    <header class="chat-header">
+      <div class="status-dot" id="status-dot" title="Backend status"></div>
+      <div>
+        <div class="chat-title">Ask about admissions</div>
+        <div class="chat-sub" id="chat-sub">Programs · Eligibility · Fees · Documents · Cutoffs · Contact</div>
+      </div>
+    </header>
+
+    <div class="chat-scroll" id="chat-scroll">
+      <div class="msg bot">
+        <div class="bubble">
+          <p>Namaste! I'm the SAKEC Admissions FAQ assistant. Ask me anything about B.Tech / M.Tech / Ph.D. / B.Voc admissions, eligibility, seats, fees, documents or cutoffs — answers are sourced from the official SAKEC website.</p>
+        </div>
+      </div>
+      <div class="msg bot" id="starter-chips-wrap">
+        <div class="bubble chips-bubble">
+          <p class="chips-label">Try asking:</p>
+          <div id="starter-chips" class="chip-row"></div>
+        </div>
+      </div>
+    </div>
+
+    <form class="composer" id="composer">
+      <input
+        id="chat-input"
+        type="text"
+        autocomplete="off"
+        placeholder="e.g. How many seats in Computer Engineering?"
+        aria-label="Type your admission question"
+      />
+      <button type="submit" id="send-btn" aria-label="Send">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 11.5L21 3L13.5 21L11 13L3 11.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </form>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

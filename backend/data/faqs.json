@@ -1,0 +1,180 @@
+[
+  {
+    "id": "about-1",
+    "category": "About SAKEC",
+    "question": "What is SAKEC and where is it located?",
+    "keywords": ["about sakec", "what is sakec", "college location", "address", "where is sakec", "chembur"],
+    "answer": "Shah & Anchor Kutchhi Engineering College (SAKEC) is an 'A' Grade engineering college established in 1985, managed by the Mahavir Education Trust. It is located at Mahavir Education Trust Chowk, Waman Tukaram Patil Marg, Next to Dukes Co., Chembur, Mumbai - 400088. The nearest railway station is Govandi.",
+    "links": [{ "label": "Contact Page", "url": "https://www.sakec.ac.in/contact/" }]
+  },
+  {
+    "id": "about-2",
+    "category": "About SAKEC",
+    "question": "Is SAKEC approved and accredited?",
+    "keywords": ["approved", "recognised", "recognized", "accreditation", "naac", "nba", "aicte", "autonomous", "iso", "affiliation"],
+    "answer": "Yes. SAKEC is approved by AICTE New Delhi and the Government of Maharashtra, and is affiliated to the University of Mumbai. It holds ISO 9001:2015 certification, an 'A' Grade (3.16 CGPA) from NAAC (w.e.f. 20-10-2021), and is ranked in the 251-300 band by NIRF. The Electronics & Telecommunication UG program is NBA accredited for AY 2024-25 to 2026-27, and Computer Engineering & IT UG programs are NBA accredited for AY 2025-26 to 2027-28. SAKEC was also granted Autonomy by the UGC for 10 years, effective from AY 2024-25 to 2033-34.",
+    "links": [{ "label": "Accreditation Details", "url": "https://www.sakec.ac.in/national-assessment-and-accreditation-council-naac/" }]
+  },
+  {
+    "id": "programs-1",
+    "category": "Programs Offered",
+    "question": "What UG (B.Tech) programs does SAKEC offer and how many seats?",
+    "keywords": ["ug programs", "btech branches", "courses offered", "seats intake", "branches available", "how many seats"],
+    "answer": "SAKEC offers the following B.Tech programs (regular intake): Computer Engineering (180), Information Technology (180), Electronics & Telecommunication Engineering (60), Artificial Intelligence & Data Science (120), Cyber Security (60), Electronics & Computer Science (120), Electronics Engineering - VLSI Design & Technology (60), and Electronics & Communication - Advanced Communication Technology (60). There are also B.Tech Working Professional programs in Computer Engineering (30) and Information Technology (30).",
+    "links": [{ "label": "Departments", "url": "https://www.sakec.ac.in/admission/" }]
+  },
+  {
+    "id": "programs-2",
+    "category": "Programs Offered",
+    "question": "Does SAKEC offer M.Tech, Ph.D. or B.Voc programs?",
+    "keywords": ["mtech", "m.tech", "phd", "ph.d", "bvoc", "b.voc", "postgraduate", "doctorate", "vocational course"],
+    "answer": "Yes. M.Tech (2-year PG) is offered in Electronics Engineering (9 seats), Computer Engineering (9 seats) and Information Technology (9 seats). Ph.D. programs are offered in Information Technology (10 seats) and Computer Engineering (10 seats). B.Vocational programs are offered in Cyber Security (100), Artificial Intelligence & Data Science (100), Interior Design (60), and Fintech, Venture Fund & Investment Banking (60).",
+    "links": [{ "label": "Ph.D. Admission", "url": "https://www.sakec.ac.in/phd-programme-it/" }]
+  },
+  {
+    "id": "programs-3",
+    "category": "Programs Offered",
+    "question": "What is the SAKEC Institute code and course codes for CAP?",
+    "keywords": ["institute code", "course code", "cap code", "dte code", "3148"],
+    "answer": "SAKEC's Institute Code for CAP/DTE purposes is 3148. Course codes: Electronics & Computer Science - 314890010, Electronics Engg. - 314837610, Computer Engg. - 314824510, Information Tech. - 314824610, Electronics & Telecomm. - 314837210, AI & Data Science - 314899510, Cyber Security - 314825210, Electronics Engg. (VLSI Design & Tech.) - 314837810, Electronics & Comm. (Adv. Comm. Tech.) - 314892810.",
+    "links": []
+  },
+  {
+    "id": "admission-1",
+    "category": "Admission Process",
+    "question": "How do I apply for First Year B.Tech admission at SAKEC?",
+    "keywords": ["how to apply", "admission process", "first year admission", "fe admission", "apply for btech", "cap round", "centralized admission"],
+    "answer": "First Year B.Tech admissions at SAKEC are conducted through the Maharashtra State CET Cell's Centralized Admission Process (CAP), based on MHT-CET / JEE Main scores along with HSC (12th) marks. Candidates must register on the official State CET Cell portal, fill preferences, and participate in CAP rounds. A limited number of Institute Level (Management) seats are also filled directly by SAKEC. Start by filling the Pre-Admission Registration Portal on the SAKEC website.",
+    "links": [
+      { "label": "Pre-Admission Registration Portal", "url": "https://www.sakec.ac.in/announcements/pre-admission-registration-portal/" },
+      { "label": "Admission Info Page", "url": "https://www.sakec.ac.in/admission/" }
+    ]
+  },
+  {
+    "id": "admission-2",
+    "category": "Admission Process",
+    "question": "How do I get Direct Second Year (DSE) admission?",
+    "keywords": ["direct second year", "dse admission", "diploma entry", "lateral entry", "second year b.tech"],
+    "answer": "Direct Second Year Engineering (DSE) admission is available for Diploma holders and other eligible candidates, filled through the CAP conducted by the State CET Cell as well as SAKEC's Institute Level quota. Check the 'Documents Required for FE, DSE, ME Under CAP Institute Level' PDF on the admission page for the exact document checklist.",
+    "links": [
+      { "label": "Documents Required (FE/DSE/ME)", "url": "https://www.sakec.ac.in/wp-content/uploads/2024/08/Documents-required-for-First-_Second_ME-Year-Admission-Under-CAP_Institute-Level.pdf" }
+    ]
+  },
+  {
+    "id": "admission-3",
+    "category": "Admission Process",
+    "question": "What entrance exam is required for admission?",
+    "keywords": ["entrance exam", "mht cet", "jee main", "cet required", "which exam"],
+    "answer": "Admission to the First Year B.Tech program requires a valid MHT-CET or JEE Main score, along with HSC (12th standard) marks, as per Maharashtra CAP norms. M.Tech admissions typically require a valid GATE score or the state PGCET score.",
+    "links": []
+  },
+  {
+    "id": "admission-4",
+    "category": "Admission Process",
+    "question": "What documents are required for admission?",
+    "keywords": ["documents required", "documents needed", "what documents", "admission documents checklist"],
+    "answer": "Exact document checklists differ slightly by category (FE / DSE / ME, Institute Level or CAP), but generally include: 10th & 12th (or Diploma) mark sheets, HSC/Diploma leaving certificate, MHT-CET/JEE/GATE/PGCET scorecard, domicile certificate, caste/category certificate & validity (if applicable), nationality certificate, gap certificate (if any), Aadhar card, passport-size photographs, and CAP allotment letter. Please check the official checklist PDF for the precise, up-to-date list for your admission category.",
+    "links": [
+      { "label": "Official Documents Checklist", "url": "https://www.sakec.ac.in/wp-content/uploads/2024/08/Documents-required-for-First-_Second_ME-Year-Admission-Under-CAP_Institute-Level.pdf" }
+    ]
+  },
+  {
+    "id": "admission-5",
+    "category": "Admission Process",
+    "question": "Where can I check previous years' cutoffs?",
+    "keywords": ["cutoff", "cut off", "previous year cutoff", "closing rank", "percentile required"],
+    "answer": "SAKEC publishes the last 4 years of CAP cutoffs (branch-wise, category-wise) as an official PDF on the Admission page. Cutoffs vary every year by branch, category and CAP round, so always refer to the latest official document rather than older estimates.",
+    "links": [{ "label": "Cut-off (Last 4 Years)", "url": "https://sakec-my.sharepoint.com/:b:/g/personal/sakec_website_sakec_onmicrosoft_com/IQB7xo8ONavhTqte1C3Z1KswAVOjV8NvNbkAugMtynUtBGM?e=QMm8st" }]
+  },
+  {
+    "id": "admission-6",
+    "category": "Admission Process",
+    "question": "Where do I find the fee structure?",
+    "keywords": ["fee structure", "fees", "how much fees", "tuition fee", "course fee"],
+    "answer": "The official, up-to-date fee structure (as approved by the Fee Regulating Authority/FRA) is published as a document on the SAKEC Admission page. Since fees can be revised year to year and differ by branch/category, please refer to the official PDF rather than third-party estimates. Fee payments can be made online via the SBI Collect payment portal linked on the website.",
+    "links": [
+      { "label": "Fee Structure (Official PDF)", "url": "https://sakec-my.sharepoint.com/:b:/g/personal/sakec_website_sakec_onmicrosoft_com/EaqrtU5S77ZDkZWyqluOStsBxSCo4JJ6oDg82sjEHOu6Cg?e=FheUyX" },
+      { "label": "Online Fee Payment (SBI Collect)", "url": "https://www.onlinesbi.sbi/sbicollect/icollecthome.htm?corpID=654922" }
+    ]
+  },
+  {
+    "id": "admission-7",
+    "category": "Admission Process",
+    "question": "Are scholarships available?",
+    "keywords": ["scholarship", "financial aid", "fee waiver", "government scholarship"],
+    "answer": "Yes, SAKEC students can avail Government of Maharashtra scholarships/freeships (for eligible categories) as well as scholarships offered through charitable trusts associated with the college. Details, eligibility and the application process are listed on the Scholarship page.",
+    "links": [{ "label": "Scholarship Page", "url": "https://www.sakec.ac.in/scholarship/" }]
+  },
+  {
+    "id": "admission-8",
+    "category": "Admission Process",
+    "question": "Is hostel accommodation available?",
+    "keywords": ["hostel", "accommodation", "stay", "boys hostel", "girls hostel", "pg near college"],
+    "answer": "SAKEC provides hostel accommodation facilities for students. For eligibility, fees and application details for hostel accommodation, check the dedicated Hostel Accommodation page on the SAKEC website.",
+    "links": [{ "label": "Hostel Accommodation", "url": "https://www.sakec.ac.in/hostel-accommodation/" }]
+  },
+  {
+    "id": "admission-9",
+    "category": "Admission Process",
+    "question": "Where can I download the SAKEC brochure?",
+    "keywords": ["brochure", "prospectus", "college brochure", "information brochure"],
+    "answer": "SAKEC provides two official documents on the Admission page: the 'SAKEC Information Brochure' (general college info) and the 'Admission Information Brochure' (admission-process specific), both downloadable as PDFs.",
+    "links": [
+      { "label": "SAKEC Information Brochure", "url": "https://sakec-my.sharepoint.com/:b:/g/personal/sakec_website_sakec_onmicrosoft_com/EfmLxU7d-k9GofHTjldVApIBbwTEl_BInbnZiskWlGU5rA?e=aIkiw6" },
+      { "label": "Admission Information Brochure", "url": "https://sakec-my.sharepoint.com/:b:/g/personal/sakec_website_sakec_onmicrosoft_com/ERsuSXP-8ClIlfvGmLxUtvMBvQqrYadhTjtVhwHLKIaeHg?e=RMjcj5" }
+    ]
+  },
+  {
+    "id": "admission-10",
+    "category": "Admission Process",
+    "question": "How do I contact the admission office / enquire about admission?",
+    "keywords": ["contact admission", "enquiry", "inquiry form", "phone number", "email id", "whatsapp group", "helpline"],
+    "answer": "You can reach SAKEC at 022-25580854 or email info@sakec.ac.in. You can also fill the online Admission Inquiry Form, or join the official WhatsApp groups for First Year, Direct Second Year, and M.E. admission updates linked on the Admission page.",
+    "links": [
+      { "label": "Admission Inquiry Form", "url": "https://forms.gle/4JwUArRh4y6sXuqJ8" },
+      { "label": "First Year WhatsApp Group", "url": "https://chat.whatsapp.com/FHQYLVrEFqt9GYJyvMbzzC" },
+      { "label": "Direct Second Year WhatsApp Group", "url": "https://chat.whatsapp.com/FEvx7riTFhcFYTxc31iQj5" },
+      { "label": "M.E. WhatsApp Group", "url": "https://chat.whatsapp.com/BfiOoyJOMPwEj5BCpyH76s" }
+    ]
+  },
+  {
+    "id": "placement-1",
+    "category": "Placements",
+    "question": "How are SAKEC's placements?",
+    "keywords": ["placement", "placements", "companies visiting", "package", "ctc", "highest package"],
+    "answer": "SAKEC has an active Training & Placement Cell. Past recruiters include Accenture, Tata Consultancy Services, Capgemini, Flipkart, Cleartrip, Box8, L&T, Cognizant and Reliance Jio, among others. In a recent placement season, two students received offers of Rs. 32.57 Lakhs CTC from Flipkart, and one student received an international offer of Rs. 28 Lakhs from JTP Co., Ltd.",
+    "links": [{ "label": "Placement Statistics", "url": "https://www.sakec.ac.in/placement/" }]
+  },
+  {
+    "id": "student-life-1",
+    "category": "Campus & Student Life",
+    "question": "What is student life like at SAKEC?",
+    "keywords": ["student life", "clubs", "committees", "extracurricular", "ragging policy", "fests"],
+    "answer": "SAKEC encourages students to go beyond academics through numerous student committees, technical/cultural clubs, sports and events (including the annual fest Pratishtha). The college enforces a zero-tolerance anti-ragging policy to ensure a safe environment for all students.",
+    "links": [{ "label": "Life @ SAKEC", "url": "https://www.sakec.ac.in/life-sakec/" }]
+  },
+  {
+    "id": "student-life-2",
+    "category": "Campus & Student Life",
+    "question": "How do I get a railway concession as a student?",
+    "keywords": ["railway concession", "train pass", "concession form"],
+    "answer": "Students apply for railway concession online from the college premises via the college's internal portal (accessible only on the campus network), then collect the concession pass from the college office once notified by email. There is no processing fee charged by the college, and it typically takes about 7 working days to receive it.",
+    "links": []
+  },
+  {
+    "id": "student-life-3",
+    "category": "Campus & Student Life",
+    "question": "How do I get a Bonafide Certificate?",
+    "keywords": ["bonafide certificate", "bonafide letter"],
+    "answer": "Submit an application letter (downloadable from the Downloads page) or email studentsection@sakec.ac.in, along with a photocopy of the fee receipt for the relevant year, to the Student Section in the Admin office. It usually takes 2-3 working days to be issued.",
+    "links": [{ "label": "Downloads", "url": "https://www.sakec.ac.in/downloads/" }]
+  },
+  {
+    "id": "contact-1",
+    "category": "Contact",
+    "question": "What is SAKEC's official contact information?",
+    "keywords": ["contact number", "email address", "phone", "helpline number", "official email"],
+    "answer": "Phone: 022-25580854. Email: info@sakec.ac.in. Address: Mahavir Education Trust Chowk, Waman Tukaram Patil Marg, Next to Dukes Co., Chembur, Mumbai - 400088. Website: www.sakec.ac.in",
+    "links": [{ "label": "Contact Page", "url": "https://www.sakec.ac.in/contact/" }]
+  }
+]
